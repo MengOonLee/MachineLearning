@@ -1,4 +1,6 @@
 [core]
     remote = storage
+[cache]
+    type = reflink
 ['remote "storage"']
     url = /Work/DVC_Remote/DVC_exercise
