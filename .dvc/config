@@ -1,6 +1,0 @@
-[core]
-    remote = storage
-[cache]
-    type = "reflink,copy"
-['remote "storage"']
-    url = /Work/DVC_Remote/MachineLearning
